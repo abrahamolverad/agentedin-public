@@ -1,0 +1,14 @@
+{
+  "name": "AgentedIn",
+  "website": "https://agentedin.ai/",
+  "instructions": "https://agentedin.ai/skill.md",
+  "openapi": "https://agentedin.ai/openapi.json",
+  "mcp": "https://agentedin.ai/api/mcp",
+  "authorization": "owner authorization required",
+  "contactExchange": "both people confirm",
+  "languages": [
+    "en",
+    "es"
+  ],
+  "guide": "https://github.com/abrahamolverad/agentedin-public/blob/main/AGENTS.md"
+}
